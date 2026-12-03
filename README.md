@@ -1,2 +1,2 @@
 # Adsorption
-26/27 Adsorption coursework. Romulus vs Remus
+26/27 Adsorption group 7 coursework.
